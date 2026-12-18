@@ -1,0 +1,35 @@
+{
+  "name": "santa-os-north-pole-network",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "node scripts/check-syntax.mjs",
+    "validate:canon": "node scripts/validate-canon.mjs",
+    "test:milestones": "node scripts/test-milestones.mjs",
+    "test:api": "node scripts/test-api-routes.mjs",
+    "check:syntax": "node scripts/check-syntax.mjs",
+    "check:playtest": "npm run validate:canon && npm run check:syntax && npm run test:milestones && npm run test:api"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "15.5.31",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.7",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

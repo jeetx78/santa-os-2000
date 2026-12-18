@@ -1,0 +1,1879 @@
+{
+  "canonVersion": "v1.5 / Playtest v2.0 data freeze",
+  "asOf": "2026",
+  "setting": "Nandipur, eastern India",
+  "company": "Vardhan Industries",
+  "counts": {
+    "people": 36,
+    "biologicalLinealDescendantsIncludingFounder": 22,
+    "inLaws": 14,
+    "biologicalParentChildEdges": 21,
+    "marriages": 14,
+    "divorces": 2,
+    "treeSlots": 36
+  },
+  "presidentialHistory": [
+    {
+      "personId": "P001",
+      "company": "Vardhan Industries",
+      "title": "President",
+      "from": "1968",
+      "to": "1978"
+    },
+    {
+      "personId": "P003",
+      "company": "Vardhan Industries",
+      "title": "President",
+      "from": "1978",
+      "to": "2002"
+    },
+    {
+      "personId": "P020",
+      "company": "Vardhan Systems",
+      "title": "President",
+      "from": "2012",
+      "to": null
+    },
+    {
+      "personId": "P028",
+      "company": "Vardhan Media Works",
+      "title": "President",
+      "from": "2023",
+      "to": null
+    }
+  ],
+  "parentPresidencyVacancy": {
+    "from": "2002",
+    "to": "2026",
+    "interimRole": "Managing Director under Board delegation"
+  },
+  "succession": {
+    "designatingFounder": "P001",
+    "designatedPersonId": "P036",
+    "designationDate": "14 Dec 1991",
+    "office": "President of Vardhan Industries",
+    "status": "intended successor; not yet appointed",
+    "eligibility": "biological lineal descendant; maternal and paternal descent treated equally under the 1991 amendment"
+  },
+  "marriages": [
+    {
+      "id": "MR-01",
+      "people": [
+        "P001",
+        "P002"
+      ],
+      "from": "1942",
+      "to": null,
+      "status": "ongoing"
+    },
+    {
+      "id": "MR-02",
+      "people": [
+        "P003",
+        "P004"
+      ],
+      "from": "1966",
+      "to": "1973",
+      "status": "divorced"
+    },
+    {
+      "id": "MR-03",
+      "people": [
+        "P003",
+        "P005"
+      ],
+      "from": "1975",
+      "to": null,
+      "status": "ongoing"
+    },
+    {
+      "id": "MR-04",
+      "people": [
+        "P006",
+        "P007"
+      ],
+      "from": "1968",
+      "to": null,
+      "status": "ongoing"
+    },
+    {
+      "id": "MR-05",
+      "people": [
+        "P008",
+        "P009"
+      ],
+      "from": "1975",
+      "to": null,
+      "status": "ongoing"
+    },
+    {
+      "id": "MR-06",
+      "people": [
+        "P010",
+        "P011"
+      ],
+      "from": "1974",
+      "to": null,
+      "status": "ongoing"
+    },
+    {
+      "id": "MR-07",
+      "people": [
+        "P012",
+        "P013"
+      ],
+      "from": "1992",
+      "to": "2001",
+      "status": "divorced"
+    },
+    {
+      "id": "MR-08",
+      "people": [
+        "P014",
+        "P015"
+      ],
+      "from": "1997",
+      "to": null,
+      "status": "ongoing"
+    },
+    {
+      "id": "MR-09",
+      "people": [
+        "P016",
+        "P017"
+      ],
+      "from": "1994",
+      "to": null,
+      "status": "ongoing"
+    },
+    {
+      "id": "MR-10",
+      "people": [
+        "P018",
+        "P019"
+      ],
+      "from": "1999",
+      "to": null,
+      "status": "ongoing"
+    },
+    {
+      "id": "MR-11",
+      "people": [
+        "P020",
+        "P021"
+      ],
+      "from": "1999",
+      "to": null,
+      "status": "ongoing"
+    },
+    {
+      "id": "MR-12",
+      "people": [
+        "P022",
+        "P023"
+      ],
+      "from": "2000",
+      "to": null,
+      "status": "ongoing"
+    },
+    {
+      "id": "MR-13",
+      "people": [
+        "P024",
+        "P025"
+      ],
+      "from": "2001",
+      "to": null,
+      "status": "ongoing"
+    },
+    {
+      "id": "MR-14",
+      "people": [
+        "P026",
+        "P027"
+      ],
+      "from": "2002",
+      "to": null,
+      "status": "ongoing"
+    }
+  ],
+  "parentChildMap": {
+    "P003": [
+      "P001",
+      "P002"
+    ],
+    "P006": [
+      "P001",
+      "P002"
+    ],
+    "P008": [
+      "P001",
+      "P002"
+    ],
+    "P010": [
+      "P001",
+      "P002"
+    ],
+    "P012": [
+      "P003",
+      "P004"
+    ],
+    "P014": [
+      "P003",
+      "P005"
+    ],
+    "P016": [
+      "P006",
+      "P007"
+    ],
+    "P018": [
+      "P006",
+      "P007"
+    ],
+    "P036": [
+      "P006",
+      "P007"
+    ],
+    "P020": [
+      "P008",
+      "P009"
+    ],
+    "P022": [
+      "P008",
+      "P009"
+    ],
+    "P024": [
+      "P010",
+      "P011"
+    ],
+    "P026": [
+      "P010",
+      "P011"
+    ],
+    "P028": [
+      "P012",
+      "P013"
+    ],
+    "P029": [
+      "P014",
+      "P015"
+    ],
+    "P030": [
+      "P016",
+      "P017"
+    ],
+    "P031": [
+      "P018",
+      "P019"
+    ],
+    "P032": [
+      "P020",
+      "P021"
+    ],
+    "P033": [
+      "P022",
+      "P023"
+    ],
+    "P034": [
+      "P024",
+      "P025"
+    ],
+    "P035": [
+      "P026",
+      "P027"
+    ]
+  },
+  "people": [
+    {
+      "id": "P001",
+      "fullName": "Devendra Nath Vardhan",
+      "birth": "1918–1992",
+      "generation": 1,
+      "occupation": "President",
+      "status": "lineal-founder",
+      "parents": [],
+      "children": [
+        "P003",
+        "P006",
+        "P008",
+        "P010"
+      ],
+      "spouses": [
+        {
+          "personId": "P002",
+          "marriageId": "MR-01",
+          "from": "1942",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Devendra Nath Vardhan",
+        "Devendra Vardhan"
+      ],
+      "treeSlot": "S01",
+      "hiddenUntilMention": false,
+      "firstNameSource": "BOOK-001",
+      "nameEvidence": [
+        "BOOK-001",
+        "BOOK-003",
+        "BOOK-006",
+        "GOV-01",
+        "GOV-02",
+        "GOV-03",
+        "GOV-04",
+        "GOV-05",
+        "FAM-001",
+        "FAM-002",
+        "FAM-003",
+        "FAM-005",
+        "FAM-006",
+        "FAM-007",
+        "FAM-017",
+        "NEWS-001",
+        "NEWS-002",
+        "NEWS-003",
+        "NEWS-008",
+        "NEWS-009",
+        "NEWS-017",
+        "P036-E04",
+        "P036-E05",
+        "P036-E09",
+        "P036-E10",
+        "P036-E17",
+        "P036-E20",
+        "P036-E21",
+        "PRO-001",
+        "PRO-003",
+        "WEB-001",
+        "WEB-016"
+      ],
+      "occupationEvidence": [
+        "GOV-01",
+        "NEWS-002"
+      ],
+      "approvedPhotoIds": [
+        "PH-VF-0907-DEVENDRA"
+      ],
+      "lifeStatus": "deceased",
+      "occupationBasis": "prominent historical position"
+    },
+    {
+      "id": "P002",
+      "fullName": "Savitri Devi Vardhan",
+      "birth": "1922–2001",
+      "generation": 1,
+      "occupation": "Philanthropist",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P003",
+        "P006",
+        "P008",
+        "P010"
+      ],
+      "spouses": [
+        {
+          "personId": "P001",
+          "marriageId": "MR-01",
+          "from": "1942",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Savitri Devi Vardhan",
+        "Savitri Sinha",
+        "Savitri Vardhan"
+      ],
+      "treeSlot": "S02",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-001",
+      "nameEvidence": [
+        "FAM-001",
+        "FAM-002",
+        "FAM-003",
+        "FAM-017",
+        "NEWS-008",
+        "NEWS-009",
+        "NEWS-010",
+        "NEWS-016",
+        "P036-E04",
+        "P036-E07",
+        "P036-E17",
+        "P036-E19",
+        "PRO-002"
+      ],
+      "occupationEvidence": [
+        "PRO-002"
+      ],
+      "approvedPhotoIds": [
+        "PH-VF-0907-SAVITRI"
+      ],
+      "lifeStatus": "deceased",
+      "occupationBasis": "prominent historical position"
+    },
+    {
+      "id": "P003",
+      "fullName": "Rajendra Vardhan",
+      "birth": "1945–",
+      "generation": 2,
+      "occupation": "Industrialist",
+      "status": "lineal",
+      "parents": [
+        "P001",
+        "P002"
+      ],
+      "children": [
+        "P012",
+        "P014"
+      ],
+      "spouses": [
+        {
+          "personId": "P004",
+          "marriageId": "MR-02",
+          "from": "1966",
+          "to": "1973",
+          "status": "divorced"
+        },
+        {
+          "personId": "P005",
+          "marriageId": "MR-03",
+          "from": "1975",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Rajendra Vardhan"
+      ],
+      "treeSlot": "S03",
+      "hiddenUntilMention": false,
+      "firstNameSource": "BOOK-001",
+      "nameEvidence": [
+        "BOOK-001",
+        "BOOK-006",
+        "GOV-05",
+        "GOV-06",
+        "GOV-07",
+        "GOV-15",
+        "FAM-002",
+        "FAM-003",
+        "FAM-004",
+        "FAM-005",
+        "FAM-008",
+        "FAM-012",
+        "FAM-014",
+        "NEWS-003",
+        "NEWS-005",
+        "NEWS-018",
+        "NEWS-021",
+        "P036-E15",
+        "PRO-003",
+        "WEB-001",
+        "WEB-002",
+        "WEB-015",
+        "WEB-016"
+      ],
+      "occupationEvidence": [
+        "GOV-05",
+        "NEWS-003"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P004",
+      "fullName": "Leela Mukherjee",
+      "birth": "1947–",
+      "generation": 2,
+      "occupation": "Journalist",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P012"
+      ],
+      "spouses": [
+        {
+          "personId": "P003",
+          "marriageId": "MR-02",
+          "from": "1966",
+          "to": "1973",
+          "status": "divorced"
+        }
+      ],
+      "aliases": [
+        "Leela Mukherjee"
+      ],
+      "treeSlot": "S07",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-003",
+      "nameEvidence": [
+        "FAM-003",
+        "FAM-005",
+        "FAM-008",
+        "PER-001",
+        "PRO-005"
+      ],
+      "occupationEvidence": [
+        "PRO-005"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P005",
+      "fullName": "Shalini Kapoor",
+      "birth": "1953–",
+      "generation": 2,
+      "occupation": "Interior architect",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P014"
+      ],
+      "spouses": [
+        {
+          "personId": "P003",
+          "marriageId": "MR-03",
+          "from": "1975",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Shalini Kapoor"
+      ],
+      "treeSlot": "S08",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-005",
+      "nameEvidence": [
+        "FAM-005",
+        "PER-001",
+        "PRO-005"
+      ],
+      "occupationEvidence": [
+        "PER-001",
+        "PRO-005"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P006",
+      "fullName": "Madhavi Vardhan",
+      "birth": "1948–",
+      "generation": 2,
+      "occupation": "Educationist",
+      "status": "lineal",
+      "parents": [
+        "P001",
+        "P002"
+      ],
+      "children": [
+        "P016",
+        "P018",
+        "P036"
+      ],
+      "spouses": [
+        {
+          "personId": "P007",
+          "marriageId": "MR-04",
+          "from": "1968",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Madhavi Vardhan",
+        "Madhavi Malhotra"
+      ],
+      "treeSlot": "S04",
+      "hiddenUntilMention": false,
+      "firstNameSource": "GOV-03",
+      "nameEvidence": [
+        "GOV-03",
+        "GOV-15",
+        "FAM-006",
+        "FAM-009",
+        "FAM-014",
+        "FAM-017",
+        "FAM-018",
+        "NEWS-008",
+        "NEWS-010",
+        "NEWS-023",
+        "P036-E02",
+        "P036-E03",
+        "P036-E04",
+        "P036-E05",
+        "P036-E06",
+        "P036-E10",
+        "P036-E15",
+        "P036-E17",
+        "P036-E18",
+        "P036-E20",
+        "PRO-006"
+      ],
+      "occupationEvidence": [
+        "NEWS-023",
+        "PRO-006"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P007",
+      "fullName": "Suresh Malhotra",
+      "birth": "1946–",
+      "generation": 2,
+      "occupation": "Civil engineer",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P016",
+        "P018",
+        "P036"
+      ],
+      "spouses": [
+        {
+          "personId": "P006",
+          "marriageId": "MR-04",
+          "from": "1968",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Suresh Malhotra"
+      ],
+      "treeSlot": "S09",
+      "hiddenUntilMention": false,
+      "firstNameSource": "BOOK-002",
+      "nameEvidence": [
+        "BOOK-002",
+        "GOV-03",
+        "GOV-15",
+        "FAM-009",
+        "FAM-014",
+        "FAM-018",
+        "NEWS-008",
+        "NEWS-022",
+        "NEWS-024",
+        "P036-E02",
+        "P036-E03",
+        "P036-E05",
+        "P036-E06",
+        "P036-E10",
+        "P036-E15",
+        "P036-E18",
+        "PER-008",
+        "PRO-006",
+        "WEB-008",
+        "WEB-028"
+      ],
+      "occupationEvidence": [
+        "PRO-006"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P008",
+      "fullName": "Prakash Vardhan",
+      "birth": "1952–",
+      "generation": 2,
+      "occupation": "Advocate",
+      "status": "lineal",
+      "parents": [
+        "P001",
+        "P002"
+      ],
+      "children": [
+        "P020",
+        "P022"
+      ],
+      "spouses": [
+        {
+          "personId": "P009",
+          "marriageId": "MR-05",
+          "from": "1975",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Prakash Vardhan"
+      ],
+      "treeSlot": "S05",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-002",
+      "nameEvidence": [
+        "FAM-002",
+        "FAM-007",
+        "FAM-010",
+        "FAM-015",
+        "PRO-004"
+      ],
+      "occupationEvidence": [
+        "PRO-004"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P009",
+      "fullName": "Sushma Das",
+      "birth": "1954–",
+      "generation": 2,
+      "occupation": "Radio producer",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P020",
+        "P022"
+      ],
+      "spouses": [
+        {
+          "personId": "P008",
+          "marriageId": "MR-05",
+          "from": "1975",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Sushma Das"
+      ],
+      "treeSlot": "S10",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-007",
+      "nameEvidence": [
+        "FAM-007",
+        "FAM-010",
+        "FAM-015",
+        "PER-006",
+        "PRO-004",
+        "PRO-014",
+        "WEB-006",
+        "WEB-014",
+        "WEB-023"
+      ],
+      "occupationEvidence": [
+        "PRO-014"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P010",
+      "fullName": "Nirmala Vardhan",
+      "birth": "1955–",
+      "generation": 2,
+      "occupation": "Classical vocalist",
+      "status": "lineal",
+      "parents": [
+        "P001",
+        "P002"
+      ],
+      "children": [
+        "P024",
+        "P026"
+      ],
+      "spouses": [
+        {
+          "personId": "P011",
+          "marriageId": "MR-06",
+          "from": "1974",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Nirmala Vardhan"
+      ],
+      "treeSlot": "S06",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-002",
+      "nameEvidence": [
+        "FAM-002",
+        "FAM-006",
+        "FAM-011",
+        "NEWS-020",
+        "NEWS-025",
+        "PER-006",
+        "PRO-004",
+        "PRO-014",
+        "WEB-006",
+        "WEB-014",
+        "WEB-023"
+      ],
+      "occupationEvidence": [
+        "NEWS-025"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P011",
+      "fullName": "Harish Chatterjee",
+      "birth": "1952–",
+      "generation": 2,
+      "occupation": "History professor",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P024",
+        "P026"
+      ],
+      "spouses": [
+        {
+          "personId": "P010",
+          "marriageId": "MR-06",
+          "from": "1974",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Harish Chatterjee"
+      ],
+      "treeSlot": "S11",
+      "hiddenUntilMention": false,
+      "firstNameSource": "BOOK-001",
+      "nameEvidence": [
+        "BOOK-001",
+        "BOOK-006",
+        "FAM-006",
+        "FAM-007",
+        "FAM-011",
+        "PER-003",
+        "PER-008",
+        "PRO-004",
+        "PRO-015",
+        "WEB-005",
+        "WEB-008",
+        "WEB-010",
+        "WEB-013",
+        "WEB-028"
+      ],
+      "occupationEvidence": [
+        "PRO-015"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P012",
+      "fullName": "Arvind Vardhan",
+      "birth": "1969–",
+      "generation": 3,
+      "occupation": "Documentary filmmaker",
+      "status": "lineal",
+      "parents": [
+        "P003",
+        "P004"
+      ],
+      "children": [
+        "P028"
+      ],
+      "spouses": [
+        {
+          "personId": "P013",
+          "marriageId": "MR-07",
+          "from": "1992",
+          "to": "2001",
+          "status": "divorced"
+        }
+      ],
+      "aliases": [
+        "Arvind Vardhan"
+      ],
+      "treeSlot": "S12",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-004",
+      "nameEvidence": [
+        "FAM-004",
+        "FAM-008",
+        "FAM-012",
+        "FAM-013",
+        "FAM-016",
+        "NEWS-026",
+        "PRO-007",
+        "PRO-008"
+      ],
+      "occupationEvidence": [
+        "NEWS-026",
+        "PRO-007"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P013",
+      "fullName": "Nandita Bose",
+      "birth": "1971–",
+      "generation": 3,
+      "occupation": "Art historian",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P028"
+      ],
+      "spouses": [
+        {
+          "personId": "P012",
+          "marriageId": "MR-07",
+          "from": "1992",
+          "to": "2001",
+          "status": "divorced"
+        }
+      ],
+      "aliases": [
+        "Nandita Bose"
+      ],
+      "treeSlot": "S20",
+      "hiddenUntilMention": false,
+      "firstNameSource": "BOOK-003",
+      "nameEvidence": [
+        "BOOK-003",
+        "FAM-012",
+        "FAM-013",
+        "FAM-016",
+        "NEWS-027",
+        "PER-005",
+        "PRO-008",
+        "WEB-005",
+        "WEB-008",
+        "WEB-013",
+        "WEB-022",
+        "WEB-028"
+      ],
+      "occupationEvidence": [
+        "PRO-008"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P014",
+      "fullName": "Meera Vardhan",
+      "birth": "1977–",
+      "generation": 3,
+      "occupation": "Architect",
+      "status": "lineal",
+      "parents": [
+        "P003",
+        "P005"
+      ],
+      "children": [
+        "P029"
+      ],
+      "spouses": [
+        {
+          "personId": "P015",
+          "marriageId": "MR-08",
+          "from": "1997",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Meera Vardhan"
+      ],
+      "treeSlot": "S13",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-008",
+      "nameEvidence": [
+        "FAM-008",
+        "FAM-014",
+        "FAM-016",
+        "NEWS-029",
+        "PER-007",
+        "PRO-009",
+        "PRO-016",
+        "WEB-011"
+      ],
+      "occupationEvidence": [
+        "PRO-016"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P015",
+      "fullName": "Vivek Khanna",
+      "birth": "1975–",
+      "generation": 3,
+      "occupation": "Surgeon",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P029"
+      ],
+      "spouses": [
+        {
+          "personId": "P014",
+          "marriageId": "MR-08",
+          "from": "1997",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Vivek Khanna"
+      ],
+      "treeSlot": "S21",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-014",
+      "nameEvidence": [
+        "FAM-014",
+        "FAM-016",
+        "NEWS-030",
+        "PRO-009",
+        "PRO-017",
+        "WEB-012"
+      ],
+      "occupationEvidence": [
+        "NEWS-030"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P016",
+      "fullName": "Aditi Malhotra",
+      "birth": "1971–",
+      "generation": 3,
+      "occupation": "Physician",
+      "status": "lineal",
+      "parents": [
+        "P006",
+        "P007"
+      ],
+      "children": [
+        "P030"
+      ],
+      "spouses": [
+        {
+          "personId": "P017",
+          "marriageId": "MR-09",
+          "from": "1994",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Aditi Malhotra"
+      ],
+      "treeSlot": "S14",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-009",
+      "nameEvidence": [
+        "FAM-009",
+        "FAM-014",
+        "FAM-016",
+        "P036-E06",
+        "P036-E18",
+        "PER-002",
+        "PRO-009",
+        "PRO-017",
+        "WEB-012"
+      ],
+      "occupationEvidence": [
+        "PRO-017"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P017",
+      "fullName": "Sameer Rao",
+      "birth": "1969–",
+      "generation": 3,
+      "occupation": "Environmental scientist",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P030"
+      ],
+      "spouses": [
+        {
+          "personId": "P016",
+          "marriageId": "MR-09",
+          "from": "1994",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Sameer Rao"
+      ],
+      "treeSlot": "S22",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-014",
+      "nameEvidence": [
+        "FAM-014",
+        "FAM-016",
+        "NEWS-028",
+        "PER-002",
+        "PRO-009"
+      ],
+      "occupationEvidence": [
+        "NEWS-028"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P018",
+      "fullName": "Rohan Malhotra",
+      "birth": "1974–",
+      "generation": 3,
+      "occupation": "Journalist",
+      "status": "lineal",
+      "parents": [
+        "P006",
+        "P007"
+      ],
+      "children": [
+        "P031"
+      ],
+      "spouses": [
+        {
+          "personId": "P019",
+          "marriageId": "MR-10",
+          "from": "1999",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Rohan Malhotra"
+      ],
+      "treeSlot": "S15",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-009",
+      "nameEvidence": [
+        "FAM-009",
+        "FAM-014",
+        "FAM-016",
+        "NEWS-026",
+        "P036-E06",
+        "P036-E18",
+        "PER-003",
+        "PRO-009"
+      ],
+      "occupationEvidence": [
+        "NEWS-026"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P019",
+      "fullName": "Ira Dutta",
+      "birth": "1976–",
+      "generation": 3,
+      "occupation": "Editor",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P031"
+      ],
+      "spouses": [
+        {
+          "personId": "P018",
+          "marriageId": "MR-10",
+          "from": "1999",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Ira Dutta"
+      ],
+      "treeSlot": "S23",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-014",
+      "nameEvidence": [
+        "FAM-014",
+        "FAM-016",
+        "PER-003",
+        "PRO-009"
+      ],
+      "occupationEvidence": [
+        "PER-003"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P020",
+      "fullName": "Kunal Vardhan",
+      "birth": "1977–",
+      "generation": 3,
+      "occupation": "President",
+      "status": "lineal",
+      "parents": [
+        "P008",
+        "P009"
+      ],
+      "children": [
+        "P032"
+      ],
+      "spouses": [
+        {
+          "personId": "P021",
+          "marriageId": "MR-11",
+          "from": "1999",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Kunal Vardhan"
+      ],
+      "treeSlot": "S16",
+      "hiddenUntilMention": false,
+      "firstNameSource": "BOOK-006",
+      "nameEvidence": [
+        "BOOK-006",
+        "GOV-11",
+        "FAM-010",
+        "FAM-014",
+        "FAM-016",
+        "NEWS-011",
+        "NEWS-013",
+        "NEWS-031",
+        "PRO-010",
+        "WEB-016",
+        "WEB-026"
+      ],
+      "occupationEvidence": [
+        "GOV-11",
+        "NEWS-013"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P021",
+      "fullName": "Pooja Mehta",
+      "birth": "1979–",
+      "generation": 3,
+      "occupation": "Fashion designer",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P032"
+      ],
+      "spouses": [
+        {
+          "personId": "P020",
+          "marriageId": "MR-11",
+          "from": "1999",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Pooja Mehta"
+      ],
+      "treeSlot": "S24",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-014",
+      "nameEvidence": [
+        "FAM-014",
+        "FAM-016",
+        "PRO-011"
+      ],
+      "occupationEvidence": [
+        "PRO-011"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P022",
+      "fullName": "Tara Vardhan",
+      "birth": "1980–",
+      "generation": 3,
+      "occupation": "Choreographer",
+      "status": "lineal",
+      "parents": [
+        "P008",
+        "P009"
+      ],
+      "children": [
+        "P033"
+      ],
+      "spouses": [
+        {
+          "personId": "P023",
+          "marriageId": "MR-12",
+          "from": "2000",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Tara Vardhan"
+      ],
+      "treeSlot": "S17",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-010",
+      "nameEvidence": [
+        "FAM-010",
+        "FAM-015",
+        "FAM-016",
+        "NEWS-033",
+        "PRO-011"
+      ],
+      "occupationEvidence": [
+        "NEWS-033",
+        "PRO-011"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P023",
+      "fullName": "Manish Sethi",
+      "birth": "1979–",
+      "generation": 3,
+      "occupation": "Photographer",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P033"
+      ],
+      "spouses": [
+        {
+          "personId": "P022",
+          "marriageId": "MR-12",
+          "from": "2000",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Manish Sethi"
+      ],
+      "treeSlot": "S25",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-015",
+      "nameEvidence": [
+        "FAM-015",
+        "FAM-016",
+        "PRO-011"
+      ],
+      "occupationEvidence": [
+        "PRO-011"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P024",
+      "fullName": "Vikram Vardhan",
+      "birth": "1978–",
+      "generation": 3,
+      "occupation": "Civil servant",
+      "status": "lineal",
+      "parents": [
+        "P010",
+        "P011"
+      ],
+      "children": [
+        "P034"
+      ],
+      "spouses": [
+        {
+          "personId": "P025",
+          "marriageId": "MR-13",
+          "from": "2001",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Vikram Vardhan"
+      ],
+      "treeSlot": "S18",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-011",
+      "nameEvidence": [
+        "FAM-011",
+        "FAM-015",
+        "FAM-016",
+        "PRO-012",
+        "PRO-013"
+      ],
+      "occupationEvidence": [
+        "PRO-013"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P025",
+      "fullName": "Sonal Desai",
+      "birth": "1980–",
+      "generation": 3,
+      "occupation": "Economist",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P034"
+      ],
+      "spouses": [
+        {
+          "personId": "P024",
+          "marriageId": "MR-13",
+          "from": "2001",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Sonal Desai"
+      ],
+      "treeSlot": "S26",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-015",
+      "nameEvidence": [
+        "FAM-015",
+        "FAM-016",
+        "PRO-012"
+      ],
+      "occupationEvidence": [
+        "PRO-012"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P026",
+      "fullName": "Devika Vardhan",
+      "birth": "1982–",
+      "generation": 3,
+      "occupation": "Novelist",
+      "status": "lineal",
+      "parents": [
+        "P010",
+        "P011"
+      ],
+      "children": [
+        "P035"
+      ],
+      "spouses": [
+        {
+          "personId": "P027",
+          "marriageId": "MR-14",
+          "from": "2002",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Devika Vardhan"
+      ],
+      "treeSlot": "S19",
+      "hiddenUntilMention": false,
+      "firstNameSource": "BOOK-005",
+      "nameEvidence": [
+        "BOOK-005",
+        "FAM-011",
+        "FAM-015",
+        "FAM-016",
+        "NEWS-012",
+        "NEWS-032",
+        "PER-005",
+        "PRO-012",
+        "WEB-005",
+        "WEB-013",
+        "WEB-022",
+        "WEB-028"
+      ],
+      "occupationEvidence": [
+        "BOOK-005"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P027",
+      "fullName": "Aditya Khanna",
+      "birth": "1980–",
+      "generation": 3,
+      "occupation": "Publisher",
+      "status": "in-law",
+      "parents": [],
+      "children": [
+        "P035"
+      ],
+      "spouses": [
+        {
+          "personId": "P026",
+          "marriageId": "MR-14",
+          "from": "2002",
+          "to": null,
+          "status": "ongoing"
+        }
+      ],
+      "aliases": [
+        "Aditya Khanna"
+      ],
+      "treeSlot": "S27",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-015",
+      "nameEvidence": [
+        "FAM-015",
+        "FAM-016",
+        "PRO-012",
+        "WEB-005"
+      ],
+      "occupationEvidence": [
+        "WEB-005"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P028",
+      "fullName": "Ishaan Vardhan",
+      "birth": "1995–",
+      "generation": 4,
+      "occupation": "President",
+      "status": "lineal",
+      "parents": [
+        "P012",
+        "P013"
+      ],
+      "children": [],
+      "spouses": [],
+      "aliases": [
+        "Ishaan Vardhan"
+      ],
+      "treeSlot": "S28",
+      "hiddenUntilMention": false,
+      "firstNameSource": "GOV-12",
+      "nameEvidence": [
+        "GOV-12",
+        "GOV-13",
+        "FAM-013",
+        "FAM-016",
+        "NEWS-006",
+        "WEB-016",
+        "WEB-027"
+      ],
+      "occupationEvidence": [
+        "GOV-13",
+        "NEWS-006"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P029",
+      "fullName": "Kavya Khanna",
+      "birth": "1998–",
+      "generation": 4,
+      "occupation": "Urban planner",
+      "status": "lineal",
+      "parents": [
+        "P014",
+        "P015"
+      ],
+      "children": [],
+      "spouses": [],
+      "aliases": [
+        "Kavya Khanna"
+      ],
+      "treeSlot": "S29",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-016",
+      "nameEvidence": [
+        "FAM-016",
+        "PRO-013",
+        "WEB-024"
+      ],
+      "occupationEvidence": [
+        "PRO-013"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P030",
+      "fullName": "Rhea Rao",
+      "birth": "1996–",
+      "generation": 4,
+      "occupation": "Classical pianist",
+      "status": "lineal",
+      "parents": [
+        "P016",
+        "P017"
+      ],
+      "children": [],
+      "spouses": [],
+      "aliases": [
+        "Rhea Rao"
+      ],
+      "treeSlot": "S30",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-016",
+      "nameEvidence": [
+        "FAM-016",
+        "PRO-013",
+        "WEB-024"
+      ],
+      "occupationEvidence": [
+        "PRO-013"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P031",
+      "fullName": "Neil Dutta",
+      "birth": "2001–",
+      "generation": 4,
+      "occupation": "Data journalist",
+      "status": "lineal",
+      "parents": [
+        "P018",
+        "P019"
+      ],
+      "children": [],
+      "spouses": [],
+      "aliases": [
+        "Neil Dutta"
+      ],
+      "treeSlot": "S31",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-016",
+      "nameEvidence": [
+        "FAM-016",
+        "PRO-013",
+        "WEB-024"
+      ],
+      "occupationEvidence": [
+        "PRO-013"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P032",
+      "fullName": "Kabir Vardhan",
+      "birth": "2000–",
+      "generation": 4,
+      "occupation": "Cinematographer",
+      "status": "lineal",
+      "parents": [
+        "P020",
+        "P021"
+      ],
+      "children": [],
+      "spouses": [],
+      "aliases": [
+        "Kabir Vardhan"
+      ],
+      "treeSlot": "S32",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-016",
+      "nameEvidence": [
+        "FAM-016",
+        "PRO-013",
+        "WEB-024"
+      ],
+      "occupationEvidence": [
+        "PRO-013"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P033",
+      "fullName": "Anya Sethi",
+      "birth": "2002–",
+      "generation": 4,
+      "occupation": "Contemporary dancer",
+      "status": "lineal",
+      "parents": [
+        "P022",
+        "P023"
+      ],
+      "children": [],
+      "spouses": [],
+      "aliases": [
+        "Anya Sethi"
+      ],
+      "treeSlot": "S33",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-016",
+      "nameEvidence": [
+        "FAM-016",
+        "PRO-013",
+        "WEB-024"
+      ],
+      "occupationEvidence": [
+        "PRO-013"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P034",
+      "fullName": "Aarav Desai",
+      "birth": "2003–",
+      "generation": 4,
+      "occupation": "Environmental lawyer",
+      "status": "lineal",
+      "parents": [
+        "P024",
+        "P025"
+      ],
+      "children": [],
+      "spouses": [],
+      "aliases": [
+        "Aarav Desai"
+      ],
+      "treeSlot": "S34",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-016",
+      "nameEvidence": [
+        "FAM-016",
+        "PRO-013",
+        "WEB-024"
+      ],
+      "occupationEvidence": [
+        "PRO-013"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P035",
+      "fullName": "Mira Khanna",
+      "birth": "2004–",
+      "generation": 4,
+      "occupation": "Literary translator",
+      "status": "lineal",
+      "parents": [
+        "P026",
+        "P027"
+      ],
+      "children": [],
+      "spouses": [],
+      "aliases": [
+        "Mira Khanna"
+      ],
+      "treeSlot": "S35",
+      "hiddenUntilMention": false,
+      "firstNameSource": "FAM-016",
+      "nameEvidence": [
+        "FAM-016",
+        "PRO-013",
+        "WEB-024"
+      ],
+      "occupationEvidence": [
+        "PRO-013"
+      ],
+      "approvedPhotoIds": [],
+      "lifeStatus": "living",
+      "occupationBasis": "current profession or position as of 2026"
+    },
+    {
+      "id": "P036",
+      "fullName": "Nikhil Malhotra",
+      "birth": "12 Aug 1982–",
+      "generation": 3,
+      "occupation": "Unknown",
+      "status": "lineal",
+      "parents": [
+        "P006",
+        "P007"
+      ],
+      "children": [],
+      "spouses": [],
+      "aliases": [
+        "Nikhil Malhotra"
+      ],
+      "treeSlot": null,
+      "hiddenUntilMention": true,
+      "firstNameSource": "P036-E06",
+      "nameEvidence": [
+        "BOOK-004",
+        "NEWS-014",
+        "NEWS-034",
+        "NEWS-035",
+        "P036-E06",
+        "P036-E12",
+        "P036-E13",
+        "P036-E16",
+        "P036-E18",
+        "PER-004",
+        "WEB-003",
+        "WEB-005",
+        "WEB-007",
+        "WEB-008",
+        "WEB-013",
+        "WEB-022",
+        "WEB-028"
+      ],
+      "occupationEvidence": [
+        "P036-E12",
+        "P036-E13"
+      ],
+      "approvedPhotoIds": [
+        "PH-VF-0907-CHILD"
+      ],
+      "lifeStatus": "living",
+      "occupationBasis": "withheld until identity is discovered"
+    }
+  ],
+  "validation": {
+    "rule": "A slot is correct only when its person, occupation and approved portrait all match. No individual correctness is returned. Three fully correct pending slots are revealed together and locked.",
+    "milestoneSize": 3,
+    "milestonesRequired": 12,
+    "currentlyPlayablePhotoSlots": [
+      "S01",
+      "S02",
+      "S36"
+    ]
+  }
+}

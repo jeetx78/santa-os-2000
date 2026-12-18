@@ -1,0 +1,257 @@
+{
+  "S01": {
+    "personId": "P001",
+    "occupation": "President",
+    "validPhotoIds": [
+      "PH-ARCH-001",
+      "PH-VF-0907-DEVENDRA"
+    ]
+  },
+  "S02": {
+    "personId": "P002",
+    "occupation": "Philanthropist",
+    "validPhotoIds": [
+      "PH-ARCH-002",
+      "PH-VF-0907-SAVITRI"
+    ]
+  },
+  "S03": {
+    "personId": "P003",
+    "occupation": "Industrialist",
+    "validPhotoIds": [
+      "PH-ARCH-003"
+    ]
+  },
+  "S04": {
+    "personId": "P006",
+    "occupation": "Educationist",
+    "validPhotoIds": [
+      "PH-ARCH-006"
+    ]
+  },
+  "S05": {
+    "personId": "P008",
+    "occupation": "Advocate",
+    "validPhotoIds": [
+      "PH-ARCH-008"
+    ]
+  },
+  "S06": {
+    "personId": "P010",
+    "occupation": "Classical vocalist",
+    "validPhotoIds": [
+      "PH-ARCH-010"
+    ]
+  },
+  "S07": {
+    "personId": "P004",
+    "occupation": "Journalist",
+    "validPhotoIds": [
+      "PH-ARCH-004"
+    ]
+  },
+  "S08": {
+    "personId": "P005",
+    "occupation": "Interior architect",
+    "validPhotoIds": [
+      "PH-ARCH-005"
+    ]
+  },
+  "S09": {
+    "personId": "P007",
+    "occupation": "Civil engineer",
+    "validPhotoIds": [
+      "PH-ARCH-007"
+    ]
+  },
+  "S10": {
+    "personId": "P009",
+    "occupation": "Radio producer",
+    "validPhotoIds": [
+      "PH-ARCH-009"
+    ]
+  },
+  "S11": {
+    "personId": "P011",
+    "occupation": "History professor",
+    "validPhotoIds": [
+      "PH-ARCH-011"
+    ]
+  },
+  "S12": {
+    "personId": "P012",
+    "occupation": "Documentary filmmaker",
+    "validPhotoIds": [
+      "PH-ARCH-012"
+    ]
+  },
+  "S13": {
+    "personId": "P014",
+    "occupation": "Architect",
+    "validPhotoIds": [
+      "PH-ARCH-014"
+    ]
+  },
+  "S14": {
+    "personId": "P016",
+    "occupation": "Physician",
+    "validPhotoIds": [
+      "PH-ARCH-016"
+    ]
+  },
+  "S15": {
+    "personId": "P018",
+    "occupation": "Journalist",
+    "validPhotoIds": [
+      "PH-ARCH-018"
+    ]
+  },
+  "S16": {
+    "personId": "P020",
+    "occupation": "President",
+    "validPhotoIds": [
+      "PH-ARCH-020"
+    ]
+  },
+  "S17": {
+    "personId": "P022",
+    "occupation": "Choreographer",
+    "validPhotoIds": [
+      "PH-ARCH-022"
+    ]
+  },
+  "S18": {
+    "personId": "P024",
+    "occupation": "Civil servant",
+    "validPhotoIds": [
+      "PH-ARCH-024"
+    ]
+  },
+  "S19": {
+    "personId": "P026",
+    "occupation": "Novelist",
+    "validPhotoIds": [
+      "PH-ARCH-026"
+    ]
+  },
+  "S20": {
+    "personId": "P013",
+    "occupation": "Art historian",
+    "validPhotoIds": [
+      "PH-ARCH-013"
+    ]
+  },
+  "S21": {
+    "personId": "P015",
+    "occupation": "Surgeon",
+    "validPhotoIds": [
+      "PH-ARCH-015"
+    ]
+  },
+  "S22": {
+    "personId": "P017",
+    "occupation": "Environmental scientist",
+    "validPhotoIds": [
+      "PH-ARCH-017"
+    ]
+  },
+  "S23": {
+    "personId": "P019",
+    "occupation": "Editor",
+    "validPhotoIds": [
+      "PH-ARCH-019"
+    ]
+  },
+  "S24": {
+    "personId": "P021",
+    "occupation": "Fashion designer",
+    "validPhotoIds": [
+      "PH-ARCH-021"
+    ]
+  },
+  "S25": {
+    "personId": "P023",
+    "occupation": "Photographer",
+    "validPhotoIds": [
+      "PH-ARCH-023"
+    ]
+  },
+  "S26": {
+    "personId": "P025",
+    "occupation": "Economist",
+    "validPhotoIds": [
+      "PH-ARCH-025"
+    ]
+  },
+  "S27": {
+    "personId": "P027",
+    "occupation": "Publisher",
+    "validPhotoIds": [
+      "PH-ARCH-027"
+    ]
+  },
+  "S28": {
+    "personId": "P028",
+    "occupation": "President",
+    "validPhotoIds": [
+      "PH-ARCH-028"
+    ]
+  },
+  "S29": {
+    "personId": "P029",
+    "occupation": "Urban planner",
+    "validPhotoIds": [
+      "PH-ARCH-029"
+    ]
+  },
+  "S30": {
+    "personId": "P030",
+    "occupation": "Classical pianist",
+    "validPhotoIds": [
+      "PH-ARCH-030"
+    ]
+  },
+  "S31": {
+    "personId": "P031",
+    "occupation": "Data journalist",
+    "validPhotoIds": [
+      "PH-ARCH-031"
+    ]
+  },
+  "S32": {
+    "personId": "P032",
+    "occupation": "Cinematographer",
+    "validPhotoIds": [
+      "PH-ARCH-032"
+    ]
+  },
+  "S33": {
+    "personId": "P033",
+    "occupation": "Contemporary dancer",
+    "validPhotoIds": [
+      "PH-ARCH-033"
+    ]
+  },
+  "S34": {
+    "personId": "P034",
+    "occupation": "Environmental lawyer",
+    "validPhotoIds": [
+      "PH-ARCH-034"
+    ]
+  },
+  "S35": {
+    "personId": "P035",
+    "occupation": "Literary translator",
+    "validPhotoIds": [
+      "PH-ARCH-035"
+    ]
+  },
+  "S36": {
+    "personId": "P036",
+    "occupation": "Architectural conservation specialist",
+    "validPhotoIds": [
+      "PH-ARCH-036",
+      "PH-VF-0907-CHILD"
+    ]
+  }
+}

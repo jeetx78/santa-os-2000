@@ -1,0 +1,386 @@
+{
+  "slots": [
+    {
+      "id": "S01",
+      "generation": 1,
+      "relation": "Founder",
+      "unidentified": false
+    },
+    {
+      "id": "S02",
+      "generation": 1,
+      "relation": "Founder's spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S03",
+      "generation": 2,
+      "relation": "Eldest child",
+      "unidentified": false
+    },
+    {
+      "id": "S04",
+      "generation": 2,
+      "relation": "Second child",
+      "unidentified": false
+    },
+    {
+      "id": "S05",
+      "generation": 2,
+      "relation": "Third child",
+      "unidentified": false
+    },
+    {
+      "id": "S06",
+      "generation": 2,
+      "relation": "Youngest child",
+      "unidentified": false
+    },
+    {
+      "id": "S07",
+      "generation": 2,
+      "relation": "First spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S08",
+      "generation": 2,
+      "relation": "Second spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S09",
+      "generation": 2,
+      "relation": "Spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S10",
+      "generation": 2,
+      "relation": "Spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S11",
+      "generation": 2,
+      "relation": "Spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S12",
+      "generation": 3,
+      "relation": "Child",
+      "unidentified": false
+    },
+    {
+      "id": "S13",
+      "generation": 3,
+      "relation": "Child",
+      "unidentified": false
+    },
+    {
+      "id": "S14",
+      "generation": 3,
+      "relation": "Child",
+      "unidentified": false
+    },
+    {
+      "id": "S15",
+      "generation": 3,
+      "relation": "Child",
+      "unidentified": false
+    },
+    {
+      "id": "S16",
+      "generation": 3,
+      "relation": "Child",
+      "unidentified": false
+    },
+    {
+      "id": "S17",
+      "generation": 3,
+      "relation": "Child",
+      "unidentified": false
+    },
+    {
+      "id": "S18",
+      "generation": 3,
+      "relation": "Child",
+      "unidentified": false
+    },
+    {
+      "id": "S19",
+      "generation": 3,
+      "relation": "Child",
+      "unidentified": false
+    },
+    {
+      "id": "S20",
+      "generation": 3,
+      "relation": "Spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S21",
+      "generation": 3,
+      "relation": "Spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S22",
+      "generation": 3,
+      "relation": "Spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S23",
+      "generation": 3,
+      "relation": "Spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S24",
+      "generation": 3,
+      "relation": "Spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S25",
+      "generation": 3,
+      "relation": "Spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S26",
+      "generation": 3,
+      "relation": "Spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S27",
+      "generation": 3,
+      "relation": "Spouse",
+      "unidentified": false
+    },
+    {
+      "id": "S28",
+      "generation": 4,
+      "relation": "Great-grandchild",
+      "unidentified": false
+    },
+    {
+      "id": "S29",
+      "generation": 4,
+      "relation": "Great-grandchild",
+      "unidentified": false
+    },
+    {
+      "id": "S30",
+      "generation": 4,
+      "relation": "Great-grandchild",
+      "unidentified": false
+    },
+    {
+      "id": "S31",
+      "generation": 4,
+      "relation": "Great-grandchild",
+      "unidentified": false
+    },
+    {
+      "id": "S32",
+      "generation": 4,
+      "relation": "Great-grandchild",
+      "unidentified": false
+    },
+    {
+      "id": "S33",
+      "generation": 4,
+      "relation": "Great-grandchild",
+      "unidentified": false
+    },
+    {
+      "id": "S34",
+      "generation": 4,
+      "relation": "Great-grandchild",
+      "unidentified": false
+    },
+    {
+      "id": "S35",
+      "generation": 4,
+      "relation": "Great-grandchild",
+      "unidentified": false
+    },
+    {
+      "id": "S36",
+      "generation": 3,
+      "relation": "Family member",
+      "unidentified": false
+    }
+  ],
+  "slotPeople": {
+    "S01": "P001",
+    "S02": "P002",
+    "S03": "P003",
+    "S04": "P006",
+    "S05": "P008",
+    "S06": "P010",
+    "S07": "P004",
+    "S08": "P005",
+    "S09": "P007",
+    "S10": "P009",
+    "S11": "P011",
+    "S12": "P012",
+    "S13": "P014",
+    "S14": "P016",
+    "S15": "P018",
+    "S16": "P020",
+    "S17": "P022",
+    "S18": "P024",
+    "S19": "P026",
+    "S20": "P013",
+    "S21": "P015",
+    "S22": "P017",
+    "S23": "P019",
+    "S24": "P021",
+    "S25": "P023",
+    "S26": "P025",
+    "S27": "P027",
+    "S28": "P028",
+    "S29": "P029",
+    "S30": "P030",
+    "S31": "P031",
+    "S32": "P032",
+    "S33": "P033",
+    "S34": "P034",
+    "S35": "P035",
+    "S36": null
+  },
+  "branches": [
+    {
+      "id": "rajendra",
+      "title": "Rajendra's branch",
+      "head": "S03",
+      "spouses": [
+        {
+          "id": "S07",
+          "label": "First marriage · divorced 1973"
+        },
+        {
+          "id": "S08",
+          "label": "Second marriage · 1975"
+        }
+      ],
+      "unions": [
+        {
+          "people": [
+            "S12",
+            "S20"
+          ],
+          "child": "S28",
+          "label": "Marriage 1992 · divorced 2001"
+        },
+        {
+          "people": [
+            "S13",
+            "S21"
+          ],
+          "child": "S29",
+          "label": "Marriage 1997"
+        }
+      ]
+    },
+    {
+      "id": "madhavi",
+      "title": "Madhavi's branch",
+      "head": "S04",
+      "spouses": [
+        {
+          "id": "S09",
+          "label": "Married 1968"
+        }
+      ],
+      "unions": [
+        {
+          "people": [
+            "S14",
+            "S22"
+          ],
+          "child": "S30",
+          "label": "Marriage 1994"
+        },
+        {
+          "people": [
+            "S15",
+            "S23"
+          ],
+          "child": "S31",
+          "label": "Marriage 1999"
+        },
+        {
+          "people": [
+            "S36"
+          ],
+          "label": "Family member"
+        }
+      ]
+    },
+    {
+      "id": "prakash",
+      "title": "Prakash's branch",
+      "head": "S05",
+      "spouses": [
+        {
+          "id": "S10",
+          "label": "Married 1975"
+        }
+      ],
+      "unions": [
+        {
+          "people": [
+            "S16",
+            "S24"
+          ],
+          "child": "S32",
+          "label": "Marriage 1999"
+        },
+        {
+          "people": [
+            "S17",
+            "S25"
+          ],
+          "child": "S33",
+          "label": "Marriage 2000"
+        }
+      ]
+    },
+    {
+      "id": "nirmala",
+      "title": "Nirmala's branch",
+      "head": "S06",
+      "spouses": [
+        {
+          "id": "S11",
+          "label": "Married 1974"
+        }
+      ],
+      "unions": [
+        {
+          "people": [
+            "S18",
+            "S26"
+          ],
+          "child": "S34",
+          "label": "Marriage 2001"
+        },
+        {
+          "people": [
+            "S19",
+            "S27"
+          ],
+          "child": "S35",
+          "label": "Marriage 2002"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+[
+  {
+    "id": "P001",
+    "name": "Devendra Nath Vardhan",
+    "birth": "1918–1992",
+    "generation": 1,
+    "occupation": "President",
+    "aliases": [
+      "Devendra Nath Vardhan",
+      "Devendra Vardhan"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Founder; President of Vardhan Industries from 1968 to 1978. Deceased; President is his prominent historical office.",
+    "lifeStatus": "deceased",
+    "occupationBasis": "prominent historical position"
+  },
+  {
+    "id": "P002",
+    "name": "Savitri Devi Vardhan",
+    "birth": "1922–2001",
+    "generation": 1,
+    "occupation": "Philanthropist",
+    "aliases": [
+      "Savitri Devi Vardhan",
+      "Savitri Sinha",
+      "Savitri Vardhan"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Philanthropist and Vardhan Foundation trustee. Deceased; philanthropy is her prominent public role.",
+    "lifeStatus": "deceased",
+    "occupationBasis": "prominent historical position"
+  },
+  {
+    "id": "P003",
+    "name": "Rajendra Vardhan",
+    "birth": "1945–",
+    "generation": 2,
+    "occupation": "Industrialist",
+    "aliases": [
+      "Rajendra Vardhan"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Industrialist; formerly President of Vardhan Industries from 1978 to 2002.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P004",
+    "name": "Leela Mukherjee",
+    "birth": "1947–",
+    "generation": 2,
+    "occupation": "Journalist",
+    "aliases": [
+      "Leela Mukherjee"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P005",
+    "name": "Shalini Kapoor",
+    "birth": "1953–",
+    "generation": 2,
+    "occupation": "Interior architect",
+    "aliases": [
+      "Shalini Kapoor"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P006",
+    "name": "Madhavi Vardhan",
+    "birth": "1948–",
+    "generation": 2,
+    "occupation": "Educationist",
+    "aliases": [
+      "Madhavi Vardhan",
+      "Madhavi Malhotra"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P007",
+    "name": "Suresh Malhotra",
+    "birth": "1946–",
+    "generation": 2,
+    "occupation": "Civil engineer",
+    "aliases": [
+      "Suresh Malhotra"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P008",
+    "name": "Prakash Vardhan",
+    "birth": "1952–",
+    "generation": 2,
+    "occupation": "Advocate",
+    "aliases": [
+      "Prakash Vardhan"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P009",
+    "name": "Sushma Das",
+    "birth": "1954–",
+    "generation": 2,
+    "occupation": "Radio producer",
+    "aliases": [
+      "Sushma Das"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P010",
+    "name": "Nirmala Vardhan",
+    "birth": "1955–",
+    "generation": 2,
+    "occupation": "Classical vocalist",
+    "aliases": [
+      "Nirmala Vardhan"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P011",
+    "name": "Harish Chatterjee",
+    "birth": "1952–",
+    "generation": 2,
+    "occupation": "History professor",
+    "aliases": [
+      "Harish Chatterjee"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P012",
+    "name": "Arvind Vardhan",
+    "birth": "1969–",
+    "generation": 3,
+    "occupation": "Documentary filmmaker",
+    "aliases": [
+      "Arvind Vardhan"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P013",
+    "name": "Nandita Bose",
+    "birth": "1971–",
+    "generation": 3,
+    "occupation": "Art historian",
+    "aliases": [
+      "Nandita Bose"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P014",
+    "name": "Meera Vardhan",
+    "birth": "1977–",
+    "generation": 3,
+    "occupation": "Architect",
+    "aliases": [
+      "Meera Vardhan"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P015",
+    "name": "Vivek Khanna",
+    "birth": "1975–",
+    "generation": 3,
+    "occupation": "Surgeon",
+    "aliases": [
+      "Vivek Khanna"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P016",
+    "name": "Aditi Malhotra",
+    "birth": "1971–",
+    "generation": 3,
+    "occupation": "Physician",
+    "aliases": [
+      "Aditi Malhotra"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P017",
+    "name": "Sameer Rao",
+    "birth": "1969–",
+    "generation": 3,
+    "occupation": "Environmental scientist",
+    "aliases": [
+      "Sameer Rao"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P018",
+    "name": "Rohan Malhotra",
+    "birth": "1974–",
+    "generation": 3,
+    "occupation": "Journalist",
+    "aliases": [
+      "Rohan Malhotra"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P019",
+    "name": "Ira Dutta",
+    "birth": "1976–",
+    "generation": 3,
+    "occupation": "Editor",
+    "aliases": [
+      "Ira Dutta"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P020",
+    "name": "Kunal Vardhan",
+    "birth": "1977–",
+    "generation": 3,
+    "occupation": "President",
+    "aliases": [
+      "Kunal Vardhan"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P021",
+    "name": "Pooja Mehta",
+    "birth": "1979–",
+    "generation": 3,
+    "occupation": "Fashion designer",
+    "aliases": [
+      "Pooja Mehta"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P022",
+    "name": "Tara Vardhan",
+    "birth": "1980–",
+    "generation": 3,
+    "occupation": "Choreographer",
+    "aliases": [
+      "Tara Vardhan"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P023",
+    "name": "Manish Sethi",
+    "birth": "1979–",
+    "generation": 3,
+    "occupation": "Photographer",
+    "aliases": [
+      "Manish Sethi"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P024",
+    "name": "Vikram Vardhan",
+    "birth": "1978–",
+    "generation": 3,
+    "occupation": "Civil servant",
+    "aliases": [
+      "Vikram Vardhan"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P025",
+    "name": "Sonal Desai",
+    "birth": "1980–",
+    "generation": 3,
+    "occupation": "Economist",
+    "aliases": [
+      "Sonal Desai"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P026",
+    "name": "Devika Vardhan",
+    "birth": "1982–",
+    "generation": 3,
+    "occupation": "Novelist",
+    "aliases": [
+      "Devika Vardhan"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P027",
+    "name": "Aditya Khanna",
+    "birth": "1980–",
+    "generation": 3,
+    "occupation": "Publisher",
+    "aliases": [
+      "Aditya Khanna"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P028",
+    "name": "Ishaan Vardhan",
+    "birth": "1995–",
+    "generation": 4,
+    "occupation": "President",
+    "aliases": [
+      "Ishaan Vardhan"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P029",
+    "name": "Kavya Khanna",
+    "birth": "1998–",
+    "generation": 4,
+    "occupation": "Urban planner",
+    "aliases": [
+      "Kavya Khanna"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P030",
+    "name": "Rhea Rao",
+    "birth": "1996–",
+    "generation": 4,
+    "occupation": "Classical pianist",
+    "aliases": [
+      "Rhea Rao"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P031",
+    "name": "Neil Dutta",
+    "birth": "2001–",
+    "generation": 4,
+    "occupation": "Data journalist",
+    "aliases": [
+      "Neil Dutta"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P032",
+    "name": "Kabir Vardhan",
+    "birth": "2000–",
+    "generation": 4,
+    "occupation": "Cinematographer",
+    "aliases": [
+      "Kabir Vardhan"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P033",
+    "name": "Anya Sethi",
+    "birth": "2002–",
+    "generation": 4,
+    "occupation": "Contemporary dancer",
+    "aliases": [
+      "Anya Sethi"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P034",
+    "name": "Aarav Desai",
+    "birth": "2003–",
+    "generation": 4,
+    "occupation": "Environmental lawyer",
+    "aliases": [
+      "Aarav Desai"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P035",
+    "name": "Mira Khanna",
+    "birth": "2004–",
+    "generation": 4,
+    "occupation": "Literary translator",
+    "aliases": [
+      "Mira Khanna"
+    ],
+    "hiddenUntilMention": false,
+    "note": "Current profession or position as of 2026.",
+    "lifeStatus": "living",
+    "occupationBasis": "current profession or position as of 2026"
+  },
+  {
+    "id": "P036",
+    "name": "Family member",
+    "birth": "Unknown",
+    "generation": 3,
+    "occupation": "Unknown",
+    "aliases": [],
+    "hiddenUntilMention": true,
+    "note": "Details are not available until supported by an opened source.",
+    "lifeStatus": "living",
+    "occupationBasis": "withheld until identity is discovered"
+  }
+]
