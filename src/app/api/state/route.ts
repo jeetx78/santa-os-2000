@@ -14,6 +14,42 @@ const q = (value: string) => encodeURIComponent(value);
 const eq = (column: string, value: string) => `${column}=eq.${q(value)}`;
 const byEvent = (eventId: string) => eq("event_id", eventId);
 
+// Connections 2.0. The report is a projection of real, revealed nominations only.
+function nominationReport(id:string, questions:any[], votes:any[]) {
+  const categories = questions.filter(q=>q.revealed_at && q.report_label && q.is_active).map(q=>({
+    label:String(q.report_label), prompt:String(q.prompt),
+    votes:votes.filter(v=>v.question_id===q.id && v.answer_participant_id===id).length,
+  })).filter(c=>c.votes>0).sort((a,b)=>b.votes-a.votes || a.label.localeCompare(b.label)).slice(0,3);
+  return {participantId:id,title:categories[0]?.label ?? "A chapter of our story",categories};
+}
+async function loadConnectionsV2(eventId:string,event:any,isAdmin:boolean,meId:string|null,people:any[],questions:any[],votes:any[],rounds:any[]) {
+  const capsuleStatus = event.connections_capsule_status ?? "open";
+  const reportsReleased = Boolean(event.connections_reports_revealed);
+  const revealedRounds = new Set(rounds.filter(r=>r.status==="revealed").map(r=>r.round_no));
+  const reportQuestions = questions.filter(q=>revealedRounds.has(q.round_no));
+  const ownCapsule = meId && !isAdmin ? await rest<any[]>(`connection_capsule?${byEvent(eventId)}&${eq("participant_id",meId)}&select=prompt_no,answer,share_allowed`) : [];
+  const sharedCapsule = capsuleStatus==="released" ? await rest<any[]>(`connection_capsule?${byEvent(eventId)}&share_allowed=eq.true&select=participant_id,prompt_no,answer&order=prompt_no.asc,participant_id.asc`) : [];
+  // Admin gets progress metadata, never non-consented response bodies.
+  const capsuleMeta = isAdmin ? await rest<any[]>(`connection_capsule?${byEvent(eventId)}&select=participant_id,prompt_no,share_allowed`) : [];
+  const roundView = rounds.map(r=>{
+    const ids = new Set(questions.filter(q=>q.round_no===r.round_no && (q.is_active || r.status==="scheduled")).map(q=>q.id));
+    const eligible = votes.filter(v=>ids.has(v.question_id));
+    const completed = people.filter(p=>ids.size>0 && [...ids].every(id=>eligible.some(v=>v.question_id===id && v.participant_id===p.id)));
+    return {roundNo:r.round_no,title:r.title,status:r.status,total:ids.size,
+      myAnswered:meId ? new Set(eligible.filter(v=>v.participant_id===meId).map(v=>v.question_id)).size : 0,
+      completed:isAdmin ? completed.length : undefined,
+      incomplete:isAdmin ? people.filter(p=>!completed.some(c=>c.id===p.id)).map(p=>p.id) : undefined};
+  });
+  return {
+    rounds:roundView,capsuleStatus,reportsReleased,finaleReleased:Boolean(event.connections_finale_released),
+    ownCapsule:ownCapsule.map(r=>({promptNo:r.prompt_no,answer:r.answer,shareAllowed:r.share_allowed===true})),
+    sharedCapsule:sharedCapsule.filter(r=>r.answer!=null).map(r=>({participantId:r.participant_id,promptNo:r.prompt_no,answer:r.answer})),
+    capsuleProgress:isAdmin ? people.map(p=>({participantId:p.id,submitted:capsuleMeta.filter(r=>r.participant_id===p.id).length,consented:capsuleMeta.filter(r=>r.participant_id===p.id&&r.share_allowed).length})) : undefined,
+    report:!isAdmin&&meId&&reportsReleased ? nominationReport(meId,reportQuestions,votes) : undefined,
+    reportPreviews:isAdmin ? people.map(p=>nominationReport(p.id,reportQuestions,votes)) : undefined,
+  };
+}
+
 async function loadState(context: Awaited<ReturnType<typeof resolveContext>>) {
   const { eventId, event, isAdmin, participant } = context;
   const meId = participant?.id ?? null;
@@ -23,7 +59,7 @@ async function loadState(context: Awaited<ReturnType<typeof resolveContext>>) {
     rest<any[]>(`santa_assignments?${byEvent(eventId)}&select=giver_id,recipient_id,roast_recipient_id`),
     rest<any[]>(`wishlist_items?${byEvent(eventId)}&select=id,participant_id,item_name,description,budget_hint,product_url,priority,photo_path,created_at&order=created_at.asc`),
     rest<any[]>(`santa_messages?${byEvent(eventId)}&select=id,sender_id,recipient_id,message_kind,body,created_at&order=created_at.asc`),
-    rest<any[]>(`connection_questions?${byEvent(eventId)}&select=id,prompt,is_active,revealed_at,correct_participant_id&order=created_at.asc`),
+    rest<any[]>(`connection_questions?${byEvent(eventId)}&select=id,prompt,is_active,revealed_at,correct_participant_id,round_no,report_label&order=created_at.asc,seed_key.asc.nullslast,id.asc`),
     rest<any[]>(`connection_answers?${byEvent(eventId)}&select=question_id,participant_id,answer_participant_id`),
     rest<any[]>(`mission_progress?${byEvent(eventId)}&select=participant_id,task_id,completed`),
   ]);
@@ -103,9 +139,12 @@ async function loadState(context: Awaited<ReturnType<typeof resolveContext>>) {
     };
   });
 
+  const roundRows = await rest<any[]>(`connection_rounds?${byEvent(eventId)}&select=round_no,title,status&order=round_no.asc`);
+  const connectionsV2 = roundRows.length ? await loadConnectionsV2(eventId,event,isAdmin,meId,peopleRows,questionRows,answerRows,roundRows) : undefined;
   const now = Date.now();
   const questions = questionRows.map((question) => ({
     id: question.id,
+    roundNo: question.round_no ?? 1,
     prompt: question.prompt,
     active: Boolean(question.is_active),
     closed: Boolean(question.revealed_at),
@@ -145,6 +184,7 @@ async function loadState(context: Awaited<ReturnType<typeof resolveContext>>) {
       questions,
       answers,
       missionChecks,
+      connectionsV2,
     },
   };
 }
@@ -329,6 +369,40 @@ export async function POST(request: Request) {
         await rest("santa_messages", { method: "POST", body: JSON.stringify({ event_id: eventId, sender_id: meId, recipient_id: recipientId, message_kind: kind, body: message }) });
         return Response.json({ ok: true });
       }
+      case "admin.connections.round": {
+        await requireAdmin(context);
+        const n=Number(body.roundNo);
+        if(!Number.isInteger(n)||n<1||n>5||!["open","close","reveal"].includes(body.command)) throw new Error("Invalid round command.");
+        await serviceFetch("/rest/v1/rpc/santa_connection_round",{method:"POST",body:JSON.stringify({p_event:eventId,p_round:n,p_action:body.command})});
+        return Response.json({ok:true});
+      }
+      case "admin.connections.release": {
+        await requireAdmin(context);
+        if(!["capsule.open","capsule.close","capsule.release","reports.release","finale.release"].includes(body.command)) throw new Error("Invalid release command.");
+        await serviceFetch("/rest/v1/rpc/santa_connection_release",{method:"POST",body:JSON.stringify({p_event:eventId,p_action:body.command})});
+        return Response.json({ok:true});
+      }
+      case "connections.finale.assets": {
+        // Last year's portraits are server-only; no public image URLs or database writes.
+        if (!context.isAdmin) {
+          await requireParticipant(context);
+          if (context.event.connections_finale_released !== true) {
+            return Response.json({error:"The final transmission has not been released."},{status:403});
+          }
+        }
+        const portraits = (await import("@/server/finale-portraits.json")).default;
+        return Response.json({portraits},{headers:{"Cache-Control":"private, no-store"}});
+      }
+      case "connections.capsule.save":
+      case "connections.capsule.withdraw": {
+        await requireParticipant(context);
+        const n=Number(body.promptNo);
+        const withdraw=action==="connections.capsule.withdraw";
+        const answer=typeof body.answer==="string"?body.answer.trim():"";
+        if(!Number.isInteger(n)||n<1||n>3||(!withdraw&&(!answer||answer.length>2000))) throw new Error("Invalid capsule response.");
+        await serviceFetch("/rest/v1/rpc/santa_connection_capsule",{method:"POST",body:JSON.stringify({p_event:eventId,p_person:meId,p_prompt:n,p_answer:answer,p_share:body.shareAllowed===true,p_withdraw:withdraw})});
+        return Response.json({ok:true});
+      }
       case "connections.submit": {
         await requireParticipant(context);
         const answers = body.answers && typeof body.answers === "object" ? body.answers as Record<string, string> : {};
@@ -431,7 +505,9 @@ export async function POST(request: Request) {
         await requireAdmin(context);
         const prompt = String(body.prompt ?? "").trim().slice(0, 300);
         if (!prompt) throw new Error("Enter a Connections prompt.");
-        await rest("connection_questions", { method: "POST", body: JSON.stringify({ event_id: eventId, prompt, is_active: true }) });
+        const roundNo = Number(body.roundNo ?? 1);
+        if (!Number.isInteger(roundNo)||roundNo<1||roundNo>5) throw new Error("Invalid round.");
+        await serviceFetch("/rest/v1/rpc/santa_connection_add",{method:"POST",body:JSON.stringify({p_event:eventId,p_round:roundNo,p_prompt:prompt})});
         return Response.json({ ok: true });
       }
       case "admin.question.reveal": {
