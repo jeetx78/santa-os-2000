@@ -117,6 +117,7 @@ async function loadState(context: Awaited<ReturnType<typeof resolveContext>>) {
       northstarFragments: (isAdmin || person.id === meId) ? person.northstar_fragments ?? [] : [],
       ledgerProgress: isAdmin ? (ledgerByPerson.get(person.id)?.verified_count ?? 0) : undefined,
       ledgerLastSaved: isAdmin ? (ledgerByPerson.get(person.id)?.updated_at ?? null) : undefined,
+      ledgerCompletedAt: isAdmin ? (person.ledger_completed_at ?? null) : undefined,
       ledgerHint: isAdmin ? (person.ledger_hint ?? "") : undefined,
       activated: isAdmin ? Boolean(person.auth_user_id) : undefined,
       roastTo: event.assignments_published || isAdmin ? (assignment?.roast_recipient_id ?? null) : null,
@@ -169,6 +170,7 @@ async function loadState(context: Awaited<ReturnType<typeof resolveContext>>) {
     isAdmin,
     participantId: meId,
     data: {
+      ledgerSnapshotAt: isAdmin ? new Date().toISOString() : undefined,
       eventName: event.name,
       eventStart: event.event_start ?? "",
       eventEnd: event.event_end ?? "",
@@ -211,6 +213,10 @@ export async function POST(request: Request) {
     const meId = context.participant?.id;
 
     switch (action) {
+      case "admin.arcade.refresh": {
+        await requireAdmin(context);
+        return Response.json({ok:true});
+      }
       case "ledger.load": {
         await requireParticipant(context);
         const rows = await rest<any[]>(`ledger_saves?${byEvent(eventId)}&${eq("participant_id",meId!)}&select=revision,save,updated_at&limit=1`);

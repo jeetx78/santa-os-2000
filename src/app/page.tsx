@@ -1,5 +1,6 @@
 "use client";
 import {ConnectionsV2,AdminConnectionsV2,type ConnectionsView} from "@/components/connections-v2";
+import {AdminArcadeDashboard} from "@/components/admin-arcade-dashboard";
 import {AccountSecurity,NorthstarPanel,AdminUpgradePanel} from "@/components/santa-upgrade-panels";
 
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -15,12 +16,13 @@ import {
 type WishItem = { id: string; name: string; description: string; budget: string; url: string; priority: string; photo: string };
 type Participant = {
   id: string; name: string; code: string; passwordHash: string | null; photo: string; bio: string;
-  ledgerProgress?:number; ledgerLastSaved?:string|null; ledgerHint?:string; ledgerCompleted?: boolean; giftOverride?: boolean; northstarFragments?: string[]; activated?: boolean;
+  ledgerProgress?:number; ledgerLastSaved?:string|null; ledgerCompletedAt?:string|null; ledgerHint?:string; ledgerCompleted?: boolean; giftOverride?: boolean; northstarFragments?: string[]; activated?: boolean;
   assignedTo: string | null; roastTo: string | null; preferences: string[]; wishlist: WishItem[]; wishlistPublic: boolean;
 };
 type SantaMessage = { id: string; fromId: string; toId: string; body: string; kind: "note" | "roast"; sentAt: string; anonymousSender?: boolean };
 type ConnectionQuestion = { roundNo?:number; id: string; prompt: string; correctId: string | null; active: boolean; closed?: boolean; voteCounts?:Record<string,number> };
 type SantaData = {
+  ledgerSnapshotAt?:string;
   connectionsV2?:ConnectionsView;
   eventName: string; eventStart: string; eventEnd: string; exchangeDate: string; budget: string;
   assignmentsPublished: boolean; northstarEnabled?: boolean; northstarReward?: string; northstarArchiveText?:string; northstarArchivePhotos?:{path:string;url:string}[]; participants: Participant[]; messages: SantaMessage[];
@@ -28,7 +30,7 @@ type SantaData = {
   missionChecks: Record<string, string[]>;
 };
 type AppId = "home" | "directory" | "preferences" | "wishlist" | "mail" | "mission" | "connections" | "arcade" | "yearbook" | "profile" | "admin" | "northstar" | "recipient" | "roast";
-type AdminTab = "overview" | "participants" | "preferences" | "assignments" | "wishlists" | "mail" | "event" | "connections" | "progress" | "upgrade";
+type AdminTab = "overview" | "participants" | "preferences" | "assignments" | "wishlists" | "mail" | "event" | "connections" | "progress" | "upgrade" | "arcade-progress";
 
 const STORAGE_KEY = "santa-os-prototype-v1";
 const SESSION_KEY = "santa-os-prototype-session-v1";
@@ -894,7 +896,7 @@ function AdminApp({ data, setAdminTab, adminTab, newParticipantName, setNewParti
     { id: "wishlists", label: "Wishlists", icon: <Star size={15}/> }, { id: "mail", label: "Santa Mail", icon: <Mail size={15}/> },
     { id: "event", label: "Event Setup", icon: <CalendarDays size={15}/> }, { id: "connections", label: "Connections", icon: <Trophy size={15}/> }, { id: "progress", label: "Mission Progress", icon: <ClipboardList size={15}/> }
   ];
-  if(backendConnected)tabs.push({id:"upgrade",label:"Game & Security",icon:<Shield size={15}/>});
+  if(backendConnected)tabs.push({id:"arcade-progress",label:"Arcade Progress",icon:<Monitor size={15}/>},{id:"upgrade",label:"Game & Security",icon:<Shield size={15}/>});
   const publishedCount = data.participants.filter((p) => p.preferences.length === 3).length;
   const assignmentCount = data.participants.filter((p) => p.assignedTo).length;
   const roastAssignmentCount = data.participants.filter((p) => p.roastTo).length;
@@ -936,6 +938,7 @@ function AdminApp({ data, setAdminTab, adminTab, newParticipantName, setNewParti
 
       {adminTab === "event" && <div className="admin-section"><h2>EVENT CONFIGURATION</h2><p className="section-subtitle">Set the event's identity, dates and suggested gift budget.</p><div className="event-settings-form"><label>EVENT TITLE<input value={data.eventName} onChange={(e) => onEventChange("eventName", e.target.value)}/></label><label>EVENT START<input type="date" value={data.eventStart} onChange={(e) => onEventChange("eventStart", e.target.value)}/></label><label>EVENT END<input type="date" value={data.eventEnd} onChange={(e) => onEventChange("eventEnd", e.target.value)}/></label><label>GIFT EXCHANGE DATE<input type="date" value={data.exchangeDate} onChange={(e) => onEventChange("exchangeDate", e.target.value)}/></label><label>GIFT BUDGET<input value={data.budget} onChange={(e) => onEventChange("budget", e.target.value)}/></label></div><div className="admin-callout"><div><b>ASSIGNMENT STATUS</b><p>{data.assignmentsPublished ? "Published to participants." : "Assignments remain private."}</p></div><span className={data.assignmentsPublished ? "live-pill" : "pending-pill"}>{data.assignmentsPublished ? "LIVE" : "DRAFT"}</span></div></div>}
 
+      {adminTab==="arcade-progress"&&backendConnected&&<AdminArcadeDashboard people={data.participants} snapshotAt={data.ledgerSnapshotAt} refresh={()=>upgradeAction({action:"admin.arcade.refresh"})} onManage={()=>setAdminTab("upgrade")}/>}
       {adminTab==="upgrade"&&backendConnected&&<AdminUpgradePanel people={data.participants} enabled={data.northstarEnabled!==false} reward={data.northstarReward||""} archiveText={data.northstarArchiveText||""} archivePhotos={data.northstarArchivePhotos||[]} action={upgradeAction}/>}
       {adminTab === "connections" && backendConnected && data.connectionsV2 && <AdminConnectionsV2 view={data.connectionsV2} questions={data.questions} answers={data.answers} people={data.participants} action={upgradeAction}/>}
       {adminTab === "connections" && (!backendConnected || !data.connectionsV2) && <div className="admin-section"><h2>CONNECTIONS GAME MANAGER</h2><p className="section-subtitle">Add prompts, inspect every participant's answer and reveal the correct group answer when each round closes.</p><form className="add-question-form" onSubmit={onAddQuestion}><input value={newQuestion} onChange={(e) => setNewQuestion(e.target.value)} placeholder="Write a new group question…" required/><button className="primary-button" type="submit"><Plus size={14}/> ADD ROUND</button></form><div className="admin-connection-list">{data.questions.map((question) => <article className="admin-connection-question" key={question.id}><div><b>{question.prompt}</b><small>{Object.keys(data.answers[question.id] ?? {}).length}/{data.participants.length} RESPONSE(S)</small><details className="admin-answer-details"><summary>VIEW PARTICIPANT ANSWERS</summary>{data.participants.map((person) => <div className="admin-answer-row" key={person.id}><span>{person.name}</span><b>{data.participants.find((candidate) => candidate.id === data.answers[question.id]?.[person.id])?.name ?? "NO ANSWER"}</b></div>)}</details></div><div className="upgrade-actions">{backendConnected&&<button className="secondary-button" onClick={()=>onQuestionWinner(question.id,"",true)}>Reveal majority</button>}<label>REVEAL ANSWER<select value={question.correctId ?? ""} onChange={(e) => onQuestionWinner(question.id, e.target.value)}><option value="">Not revealed</option>{data.participants.map((person) => <option key={person.id} value={person.id}>{person.name}</option>)}</select></label></div></article>)}</div></div>}
