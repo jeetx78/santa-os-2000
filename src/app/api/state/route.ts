@@ -1,3 +1,4 @@
+// Santa OS: wishlist aggregation and independent assignment release v1
 import { validateCloudSave } from "@/server/ledger-save";
 import { validateLedgerSolution } from "@/server/santa-completion";
 import { verifyCurrentPassword, rotateParticipantCode } from "@/server/santa-accounts";
@@ -69,8 +70,7 @@ async function loadState(context: Awaited<ReturnType<typeof resolveContext>>) {
   const permittedAssignments = isAdmin ? assignmentRows : (event.assignments_published ? assignmentRows.filter((row) => row.giver_id === meId) : []);
   const assignmentByGiver = new Map<string, any>(permittedAssignments.map((row) => [row.giver_id, row]));
   const myAssignment = meId && event.assignments_published ? assignmentByGiver.get(meId) : null;
-  const giftUnlocked = Boolean(participant?.ledger_completed_at || participant?.gift_unlock_override);
-  const assignedRecipientId = giftUnlocked ? (myAssignment?.recipient_id ?? null) : null;
+  const assignedRecipientId = myAssignment?.recipient_id ?? null;
   const permittedWishlists = wishlistRows.filter((item) => {
     if (isAdmin || item.participant_id === meId) return true;
     const owner = peopleRows.find((person) => person.id === item.participant_id);
@@ -79,9 +79,9 @@ async function loadState(context: Awaited<ReturnType<typeof resolveContext>>) {
   });
 
   const wishlistByOwner = new Map<string, any[]>();
-  await Promise.all(permittedWishlists.map(async (item) => {
-    const list = wishlistByOwner.get(item.participant_id) ?? [];
-    list.push({
+  const resolvedWishlists = await Promise.all(permittedWishlists.map(async (item) => ({
+    ownerId: item.participant_id,
+    wish: {
       id: item.id,
       name: item.item_name,
       description: item.description ?? "",
@@ -89,9 +89,13 @@ async function loadState(context: Awaited<ReturnType<typeof resolveContext>>) {
       url: item.product_url ?? "",
       priority: item.priority ?? "Would love",
       photo: await signedMediaUrl(item.photo_path),
-    });
-    wishlistByOwner.set(item.participant_id, list);
-  }));
+    },
+  })));
+  for (const { ownerId, wish } of resolvedWishlists) {
+    const list = wishlistByOwner.get(ownerId) ?? [];
+    list.push(wish);
+    wishlistByOwner.set(ownerId, list);
+  }
 
   const permittedPreferences = isAdmin ? preferenceRows : preferenceRows.filter((row) => row.participant_id === meId);
   const preferencesByOwner = new Map<string, string[]>();

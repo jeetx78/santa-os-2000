@@ -1,3 +1,4 @@
+// Santa OS: wishlist aggregation and independent assignment release v1
 "use client";
 import RadioMonsoon from "@/components/radio-monsoon";
 import LastMessage from "@/components/last-message";
@@ -371,7 +372,7 @@ export default function Home() {
     const term = selectionText; if (!term) return; setSelectionText(""); submitSearch(undefined, term, "web");
   }
   function resetProgress() {
-    if (!window.confirm("Clear discoveries, notes and all tree placements? In cloud mode the reset will sync to your account. Your already-recorded gift unlock will not be revoked.")) return;
+    if (!window.confirm("Clear discoveries, notes and all tree placements? In cloud mode the reset will sync to your account. Your already-recorded game completion will not be revoked.")) return;
     reset(); setSelectedId(null); setQuery(""); setSubmittedQuery(""); setSecretResult(null); setEndingMusic(false); setToast("Research files cleared.");
   }
 

@@ -1,3 +1,4 @@
+// Santa OS: wishlist aggregation and independent assignment release v1
 "use client";
 import { useState } from "react";
 type ArcadePerson = {id:string;name:string;ledgerProgress?:number;ledgerLastSaved?:string|null;ledgerCompleted?:boolean;ledgerCompletedAt?:string|null;giftOverride?:boolean};
@@ -47,18 +48,18 @@ export function AdminArcadeDashboard({people,snapshotAt,refresh,onManage}:{peopl
     </div>
     <div className="arcd-filters">
       <label>Search <input value={search} onChange={e=>setSearch(e.target.value)} placeholder="Participant name"/></label>
-      <label>Status <select value={filter} onChange={e=>setFilter(e.target.value as Filter)}><option value="all">All participants</option><option value="investigating">Investigating</option><option value="deduction">Final deduction pending</option><option value="completed">Solved</option><option value="not-started">No cloud save</option><option value="override">Gift override enabled</option></select></label>
+      <label>Status <select value={filter} onChange={e=>setFilter(e.target.value as Filter)}><option value="all">All participants</option><option value="investigating">Investigating</option><option value="deduction">Final deduction pending</option><option value="completed">Solved</option><option value="not-started">No cloud save</option><option value="override">Historical override</option></select></label>
       <label>Sort <select value={sort} onChange={e=>setSort(e.target.value as typeof sort)}><option value="progress">Progress</option><option value="recent">Recent save</option><option value="name">Name</option></select></label>
     </div>
-    <div className="arcd-caption"><span>{visible.length} of {rows.length} participants</span><span>{overrides} manual gift override{overrides===1?"":"s"} · <button className="arcd-link" type="button" onClick={onManage}>Manage hints & overrides</button></span></div>
+    <div className="arcd-caption"><span>{visible.length} of {rows.length} participants</span><span>{overrides} historical override{overrides===1?"":"s"} · <button className="arcd-link" type="button" onClick={onManage}>Manage hints</button></span></div>
     <div className="arcd-list">{visible.map(row=><article key={row.person.id} className="arcd-person">
-      <div className="arcd-person-head"><div><h3>{row.person.name}</h3>{row.person.giftOverride&&<span className="arcd-override">MANUAL GIFT OVERRIDE</span>}</div><span className={"arcd-status arcd-"+row.status}>{labels[row.status]}</span></div>
+      <div className="arcd-person-head"><div><h3>{row.person.name}</h3>{row.person.giftOverride&&<span className="arcd-override">HISTORICAL OVERRIDE</span>}</div><span className={"arcd-status arcd-"+row.status}>{labels[row.status]}</span></div>
       <div className="arcd-count"><b>{row.verified}<small>/36</small></b><span>{Math.round(row.verified/36*100)}% · {row.milestones}/12 milestones</span></div>
       <progress max={36} value={row.verified} aria-label={row.person.name+" verified positions"}/>
       <div className="arcd-milestones" aria-label={row.milestones+" of 12 milestones completed"}>{Array.from({length:12},(_,i)=><span key={i} title={"Milestone "+(i+1)} className={i<row.milestones?"done":i===row.milestones&&row.verified%3>0?"partial":""}>{i+1}</span>)}</div>
       <div className="arcd-times"><div><small>LAST CLOUD SAVE</small><b>{dateLabel(row.person.ledgerLastSaved)}</b><span>{timeAgo(row.person.ledgerLastSaved)}{row.completed&&row.savedCount<36?" · last save "+row.savedCount+"/36":""}</span></div><div><small>GAME COMPLETED</small><b>{dateLabel(row.person.ledgerCompletedAt)}</b><span>{row.completed?"Final solution authenticated":"Not yet authenticated"}</span></div></div>
     </article>)}</div>
     {!visible.length&&<p className="arcd-empty">No participants match these filters.</p>}
-    <p className="arcd-foot">Progress is based on the last authenticated cloud save (or a verified final solution). No cloud save does not prove a participant has never opened the game. A manual gift override is not a solved investigation. Investigation notes, searched documents and puzzle answers are not displayed.</p>
+    <p className="arcd-foot">Progress is based on the last authenticated cloud save (or a verified final solution). No cloud save does not prove a participant has never opened the game. Historical overrides neither affect gift access nor count as a solved investigation. Investigation notes, searched documents and puzzle answers are not displayed.</p>
   </section>;
 }
