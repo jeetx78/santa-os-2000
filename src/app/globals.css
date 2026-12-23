@@ -389,3 +389,171 @@ label input, label textarea, label select { margin-top: 6px; font: 11px var(--sa
 .arcd-milestones{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:2px}.arcd-milestones span{font:9px/1.5 "Courier New",monospace;text-align:center;padding:3px 0;background:#e5e6da;color:#7b7d71;border:1px solid #d1d6c7}.arcd-milestones span.done{background:#557d5b;color:#fff;border-color:#557d5b}.arcd-milestones span.partial{background:#e9d7a9;color:#5c4b24;border-color:#ccb77c}
 .arcd-times{display:grid;grid-template-columns:1fr 1fr;gap:9px;border-top:1px dotted #aab3a3;padding-top:9px}.arcd-times>div{display:grid;gap:4px;min-width:0}.arcd-times b{font:bold 11px/1.4 Arial,sans-serif;overflow-wrap:anywhere}.arcd-times span{font:10px Arial,sans-serif;color:#637261}.arcd-foot,.arcd-empty{font:11px/1.6 Arial,sans-serif;color:#657060;margin:0}.arcd-error{font:12px Arial,sans-serif;color:#8c2c2c}
 @media(max-width:650px){.arcd-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.arcd-filters{grid-template-columns:1fr 1fr}.arcd-filters label:first-child{grid-column:1/-1}.arcd-list{grid-template-columns:1fr}}
+
+/* SANTA OS — WISHLIST READABILITY FIX */
+
+.wish-card-grid,
+.recipient-wishes,
+.retro-gift-grid {
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 360px), 1fr)
+  );
+  gap: 14px;
+  align-items: start;
+}
+
+.wishlist-items,
+.assigned-wishlist {
+  min-width: 0;
+}
+
+/* Expand cards according to their content */
+
+.wish-card,
+.recipient-wishes article,
+.retro-gift {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  gap: 10px;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+/* Keep images inside their containers */
+
+.wish-gift-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.wish-gift-art:not(:has(img)) {
+  display: none;
+}
+
+.wish-gift-art img,
+.recipient-wishes article > img,
+.retro-gift > img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  max-width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+  object-position: center;
+  background: #ede8dc;
+  border: 1px solid #d7cebd;
+}
+
+/* Readable titles */
+
+.wish-card h3,
+.recipient-wishes article > b,
+.retro-gift h3 {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #314b3c;
+  margin: 0;
+}
+
+/* Show complete descriptions */
+
+.wish-card p,
+.recipient-wishes article > span,
+.retro-gift p,
+.admin-wish-detail > span {
+  display: block;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #424a3e;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  max-height: none;
+  overflow: visible;
+  margin: 0;
+}
+
+/* Put title and description before the photo */
+
+.wish-card-top {
+  order: -3;
+}
+
+.wish-card h3,
+.recipient-wishes article > b,
+.retro-gift h3 {
+  order: -2;
+}
+
+.wish-card p,
+.recipient-wishes article > span,
+.retro-gift p {
+  order: -1;
+}
+
+/* Improve price, priority and product links */
+
+.wish-card-bottom {
+  order: 1;
+  margin-top: 4px;
+  padding-top: 10px;
+  border-top: 1px solid #e3dccd;
+}
+
+.wish-card-top,
+.wish-card-bottom {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wish-card-bottom,
+.wish-card-bottom a,
+.recipient-wishes small,
+.recipient-wishes a,
+.retro-gift > small {
+  font-size: 11px;
+}
+
+/* Admin wishlist readability */
+
+.admin-wish-detail {
+  align-items: flex-start;
+  overflow-wrap: anywhere;
+}
+
+.admin-wish-detail > img {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  background: #ede8dc;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+  .wish-card-grid,
+  .recipient-wishes,
+  .retro-gift-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .wish-card,
+  .recipient-wishes article,
+  .retro-gift {
+    padding: 12px;
+  }
+
+  .wish-gift-art img,
+  .recipient-wishes article > img,
+  .retro-gift > img {
+    height: 150px;
+  }
+}
